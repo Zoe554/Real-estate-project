@@ -1,0 +1,12 @@
+.header{
+  
+  color: white;
+  height: 10vh;
+  background: linear-gradient(to left, #059669, #a3e635);
+  position: sticky; 
+  position: -webkit-sticky; 
+  top: 0;
+  z-index: 1000;             
+  width: 100%;    
+         
+}

@@ -1,0 +1,146 @@
+
+
+<link rel="stylesheet" href="request.css"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+
+
+<!-- For Request Header -->
+    <header class="header">
+        <div class="max-w-7xl mx-auto px-4 py-2 flex items-center justify-between">
+         
+            <!-- Logo -->
+            <div class="flex items-center space-x-2">
+                <img src="https://cdn-icons-png.flaticon.com/512/25/25694.png" alt="Logo" class="w-8 h-8 filter invert brightness-0">
+                <h1 class="text-1xl font-bold text-white">Akachi's Property Centre</h1>
+            </div>
+
+            <!-- Navigation -->
+            <nav>
+                <ul class="flex space-x-4 text-sm font-bold text-white">
+                    <li><a href="index.html" class="hover:text-green-200 transition">HOME</a></li>
+                    <li><a href="for_sale.html" class="hover:text-green-200 transition">FOR SALE</a></li>
+                    <li><a href="for_rent.html" class="hover:text-green-200 transition">FOR RENT</a></li>
+                    <li><a href="company.html" class="hover:text-green-200 transition">COMPANIES</a></li>
+                    <li><a href="request.html" class="hover:text-green-200 transition">REQUESTS</a></li>
+                    <li><a href="market.html" class="hover:text-green-200 transition">MARKET TRENDS</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+
+
+
+<section class="bg-white py-16 px-4">
+  <div class="max-w-3xl mx-auto">
+    <h2 class="text-3xl md:text-4xl font-bold text-center text-green-800 mb-8"data-aos="fade-up">Send a Property Request</h2>
+    
+    <form class="bg-gray-100 p-8 rounded-xl shadow-md space-y-6">
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1">Full Name</label>
+          <input type="text" placeholder="e.g Akachi Placid" class="w-full border border-gray-300 rounded-md p-3 focus:ring-2 focus:ring-blue-400 outline-none">
+        </div>
+        
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1">Email Address</label>
+          <input type="email" placeholder="you@example.com" class="w-full border border-gray-300 rounded-md p-3 focus:ring-2 focus:ring-blue-400 outline-none">
+        </div>
+        
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1">Phone Number</label>
+          <input type="tel" placeholder="e.g 0803 123 4567" class="w-full border border-gray-300 rounded-md p-3 focus:ring-2 focus:ring-blue-400 outline-none">
+        </div>
+        
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1">Request Type</label>
+          <select class="w-full border border-gray-300 rounded-md p-3 focus:ring-2 focus:ring-blue-400 outline-none">
+            <option>Buy</option>
+            <option>Rent</option>
+            <option>Lease</option>
+          </select>
+        </div>
+      </div>
+      
+      <div>
+        <label class="block text-sm font-medium text-gray-700 mb-1">Preferred Location</label>
+        <input type="text" placeholder="e.g., Lekki, Abuja, Enugu" class="w-full border border-gray-300 rounded-md p-3 focus:ring-2 focus:ring-blue-400 outline-none">
+      </div>
+      
+      <div>
+        <label class="block text-sm font-medium text-gray-700 mb-1">Describe Your Request</label>
+        <textarea rows="5" placeholder="E.g., 3-bedroom flat with parking space, within ₦1.5M budget..." class="w-full border border-gray-300 rounded-md p-3 focus:ring-2 focus:ring-blue-400 outline-none"></textarea>
+      </div>
+      
+      <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-medium py-3 rounded-md transition duration-300">Submit Request</button>
+    </form>
+  </div>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 800, // Animation duration (ms)
+    once: true, // Animate only once
+  });
+</script>
+</section>
+
+
+    <footer class="bg-gray-900 text-white py-12">
+  <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-4 gap-10">
+
+    <!-- Brand Info -->
+    <div>
+      <h2 class="text-2xl font-bold mb-2">Akachi's Property centre</h2>
+      <p class="text-sm text-gray-400">
+        Trusted real estate company helping Nigerians buy, rent, and invest smartly across the nation.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div>
+      <h4 class="text-lg font-semibold mb-3">Quick Links</h4>
+      <ul class="space-y-2 text-sm text-gray-400">
+        <li><a href="index.html" class="hover:text-white">Home</a></li>
+        <li><a href="for_sale.html" class="hover:text-white">For Sale</a></li>
+        <li><a href="for_rent.html" class="hover:text-white">For Rent</a></li>
+        <li><a href="company.html" class="hover:text-white">Companies</a></li>
+        <li><a href="market.html" class="hover:text-white">Market Trends</a></li>
+        <li><a href="request.html" class="hover:text-white">Request</a></li>
+      </ul>
+    </div>
+
+    <!-- Newsletter Form -->
+    <div>
+      <h4 class="text-lg font-semibold mb-3">Subscribe</h4>
+      <p class="text-sm text-gray-400 mb-3">Get the latest listings and trends straight to your inbox.</p>
+      <form class="space-y-3">
+        <input type="email" placeholder="Enter your email"
+               class="w-full px-3 py-2 rounded bg-gray-800 text-white placeholder-gray-400 border border-gray-700 focus:outline-none focus:ring-2 focus:ring-blue-500">
+        <button type="submit"
+                class="w-full bg-blue-600 hover:bg-blue-700 transition text-white py-2 rounded font-medium">
+          Subscribe
+        </button>
+      </form>
+    </div>
+
+    <!-- Embedded Google Map -->
+    <div>
+      <h4 class="text-lg font-semibold mb-3">Find Us</h4>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1982.0513230961163!2d3.4030586711406936!3d6.449639384614315!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103bf45fe5d1f5fb%3A0x469fb9b29f3a1ebd!2sLekki%20Phase%201!5e0!3m2!1sen!2sng!4v1700000000000"
+        width="100%" height="180" style="border:0;" allowfullscreen="" loading="lazy"
+        class="rounded-md shadow-md">
+      </iframe>
+    </div>
+  </div>
+
+  <!-- Footer Bottom -->
+  <div class="mt-12 border-t border-gray-700 pt-6 text-center text-sm text-gray-500">
+    &copy; 2025 Akachi's Property centre. All rights reserved. | Built with ❤️ by Akachi Placid
+  </div>
+</footer>
